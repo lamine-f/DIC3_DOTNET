@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BanqueMLF/BanqueMLF.csproj" />
+  <Project Path="BanqueMLFTests/BanqueMLFTests.csproj" />
+</Solution>
